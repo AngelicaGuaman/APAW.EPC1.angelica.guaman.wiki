@@ -2,6 +2,9 @@
 
 A continuación, se describen las tareas a realizar.
 
+## Creación de entidades
+Crear las entidades para el escenario elegido. 
+
 ## Singleton
 Factoría con patrón Singleton de una entidad. Se almacenan y se buscan las entidades por la id de la entidad . La factoría no los crea, solo gestiona los objetos. Debe ir con test de prueba.
 
